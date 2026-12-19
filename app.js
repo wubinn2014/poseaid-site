@@ -112,6 +112,112 @@
       footerPrivacy: "Privacy Policy",
       footerRefund: "Apple Refunds"
     },
+    es: {
+      htmlLang: "es",
+      brand: "PoseAid",
+      navHow: "Cómo funciona",
+      navFeatures: "Funciones",
+      navPrivacy: "Privacidad",
+      navFaq: "Preguntas",
+      navSupport: "Soporte",
+      navCta: "Descargar",
+      h1Pre: "Sal natural en cada foto, ",
+      h1Em: "sin esfuerzo",
+      heroSub: "No más quedarte congelado ni preguntarte qué hacer con las manos.<br>Elige una pose, sigue la silueta en vivo y deja que tu iPhone te guíe en voz alta en 10 idiomas.",
+      ctaSmall: "Descárgalo en el",
+      ctaBig: "App Store para iPhone",
+      ctaScan: "Escanear código QR",
+      heroNote: "30 poses gratis · Desbloqueo único de $0.99 para las 766 poses · Sin suscripción · 100% en tu dispositivo",
+      sticker1: "766 poses listas",
+      sticker2: "Guía por voz en vivo",
+      sticker3: "10 idiomas",
+      sticker4: "100% en tu iPhone",
+      stepsH2Pre: "Tres pasos para lograr ",
+      stepsH2Em: "fotos de revista",
+      stepsSub: "Ya sea que dispares solo con trípode, en pareja durante un viaje o con toda la familia.",
+      step1Pill: "Paso 1 · Elige",
+      step1Title: "Explora 766 poses curadas",
+      step1Desc: "Filtra por de pie, sentado, apoyado, solo, pareja o grupo, y encuentra una idea favorecedora en segundos.",
+      step2Pill: "Paso 2 · Alinea",
+      step2Title: "Sigue la silueta en vivo",
+      step2Desc: "Encaja tu postura con la silueta en pantalla junto con guías de tercios, aire superior y nivel del horizonte.",
+      step3Pill: "Paso 3 · Escucha y dispara",
+      step3Title: "Recibe guía por voz en vivo",
+      step3Desc: "Tu iPhone te da indicaciones suaves en voz alta — «da un paso atrás», «sube el brazo izquierdo» — para clavar cada toma.",
+      featH2Pre: "Hecho para el instante ",
+      featH2Em: "antes del disparo",
+      featSub: "Sin adivinar al editar después. Todo lo necesario para dirigirte solo o guiar a quien sostiene tu teléfono.",
+      f1Tag: "Biblioteca",
+      f1Title: "766 Poses de Referencia",
+      f1Desc: "Organizadas por postura, ropa, accesorios y número de personas.",
+      f2Tag: "Guías en vivo",
+      f2Title: "Silueta y Encuadre",
+      f2Desc: "Regla de tercios, espacio superior y nivel horizontal integrados.",
+      f3Tag: "Coach de voz",
+      f3Title: "10 Idiomas Hablados",
+      f3Desc: "Cambia fácilmente entre English, 中文, Français, Español, 日本語, 한국어 y más.",
+      f4Tag: "Sin suscripción",
+      f4Title: "$0.99 pago único",
+      f4Desc: "Prueba 30 poses gratis y desbloquea las 766 para siempre con En Familia.",
+      principleLabel: "Por qué creamos PoseAid",
+      principleText: "La mayoría de apps de poses esconden ideas básicas tras una suscripción de $9.99/semana o te piden subir fotos a un servidor. PoseAid lo mantiene simple, honesto y totalmente privado: guía en tiempo real en tu iPhone por un solo pago de $0.99.",
+      privH2Pre: "Tus fotos siguen siendo ",
+      privH2Em: "solo tuyas",
+      privSub: "Sin cuentas, sin subidas a la nube y sin rastreadores — nunca.",
+      p1Title: "Procesamiento 100% local",
+      p1Desc: "El ajuste de poses, las siluetas, el encuadre y la guía por voz ocurren exclusivamente en tu iPhone. Ninguna foto sale de tu dispositivo. Lee nuestra <a class=\"pa-inline-link\" href=\"privacy.html\">Política de privacidad</a>.",
+      p2Title: "Pago único de $0.99, sin suscripciones",
+      p2Desc: "Empieza gratis con 30 poses en todas las categorías. ¿Te gusta? Desbloquea las 766 poses (y futuras incorporaciones) para siempre con una sola compra, compatible con En Familia.",
+      walkH2Pre: "Echa un vistazo ",
+      walkH2Em: "por dentro",
+      walkSub: "Haz clic en las pantallas laterales o en los puntos para explorar PoseAid.",
+      slides: [
+        { title: "Cámara de poses inteligente", desc: "Elige una pose y alinéate con la silueta en tiempo real." },
+        { title: "Poses sentadas y naturales", desc: "Filtra por de pie, sentado, ropa o accesorios con un toque." },
+        { title: "Parejas y grupos", desc: "Coordina a dos o más personas con siluetas claras lado a lado." },
+        { title: "10 idiomas de voz", desc: "Cambia la voz y la interfaz al instante dentro de la app." },
+        { title: "Desbloqueo único", desc: "30 poses gratis. Desbloquea las 766 para siempre por $0.99 — sin suscripción." }
+      ],
+      qrH2Pre: "¿Listo para tu ",
+      qrH2Em: "mejor foto hasta ahora?",
+      qrSub: "Escanea con la cámara de tu iPhone o toca abajo para abrir PoseAid en el App Store.",
+      n1Text: "«Siempre me quedaba rígida cuando mi pareja tomaba fotos de viaje. Ahora el teléfono me guía paso a paso por voz.»",
+      n1Tag: "Solo y viajes",
+      n2Text: "«Tener la silueta directamente en la cámara hace que las fotos en pareja sean diez veces más rápidas y naturales.»",
+      n2Tag: "Fotos en pareja",
+      n3Text: "«10 idiomas hablados — incluyendo español, inglés, chino, japonés, coreano y francés.»",
+      n3Tag: "Voz multilingüe",
+      n4Text: "«Por fin una app de cámara sin suscripciones, sin registro y sin rastreo.»",
+      n4Tag: "$0.99 pago único",
+      qrHint: "Apunta con la cámara de tu iPhone para instalar",
+      qrBtn: "Abrir App Store",
+      faqH2Pre: "¿Preguntas? ",
+      faqH2Em: "Aquí tienes respuestas.",
+      faqSub: "Todo lo que necesitas saber sobre PoseAid, el desbloqueo y tu privacidad.",
+      fq0: "¿Cómo desbloqueo todas las poses?",
+      fa0: "30 poses son gratis. Toca cualquier pose con candado o el botón de desbloqueo en Ajustes (icono de engranaje) y pulsa Desbloquear todo. Es un pago único de $0.99, sin suscripción.",
+      fq1: "Compré el desbloqueo, pero las poses salen bloqueadas en mi nuevo iPhone.",
+      fa1: "Abre la pantalla de compra y toca Restaurar compras. Asegúrate de usar la misma cuenta de Apple con la que compraste. Con En Familia activo, tus familiares también pueden usarlo.",
+      fq2: "¿Cómo solicito un reembolso?",
+      fa2: "Apple gestiona todas las compras. Puedes pedir un reembolso en cualquier momento en <a class=\"pa-inline-link\" href=\"https://reportaproblem.apple.com\" target=\"_blank\" rel=\"noreferrer\">reportaproblem.apple.com</a>.",
+      fq3: "La cámara se ve negra o no se guardan las fotos.",
+      fa3: "Ve a Ajustes › Privacidad y seguridad › Cámara y activa PoseAid. Para guardar fotos, revisa Ajustes › Privacidad y seguridad › Fotos › PoseAid y permite añadir fotos.",
+      fq4: "¿Puedo cambiar el idioma o desactivar la voz?",
+      fa4: "Sí. Toca el engranaje dentro de la app: el globo cambia entre los 10 idiomas y el altavoz activa o desactiva la guía por voz.",
+      fq5: "¿PoseAid sube mis fotos a internet?",
+      fa5: "No. Todo se procesa localmente en tu iPhone sin recopilar datos. Consulta nuestra <a class=\"pa-inline-link\" href=\"privacy.html\">Política de privacidad</a>.",
+      supportTitle: "¿Necesitas ayuda o quieres pedir una pose?",
+      supportDesc: "¿Dudas, errores o sugerencias? Solemos responder en un plazo de 2 días laborables.",
+      footerTag: "Tu coach de poses y composición de bolsillo para iPhone.",
+      footerDownload: "Descargar",
+      footerQr: "Código QR",
+      footerSupportCol: "Soporte",
+      footerFaq: "Preguntas frecuentes",
+      footerContact: "Contactar soporte",
+      footerLegal: "Legal",
+      footerPrivacy: "Política de privacidad",
+      footerRefund: "Reembolsos de Apple"
+    },
     "zh-Hans": {
       htmlLang: "zh-CN",
       brand: "PoseAid",
@@ -331,17 +437,18 @@
   function detectInitialLang() {
     var params = new URLSearchParams(window.location.search);
     var q = params.get("lang");
-    if (q === "en" || q === "zh-Hans" || q === "zh-Hant") return q;
+    if (q === "en" || q === "es" || q === "zh-Hans" || q === "zh-Hant") return q;
     if (q === "zh" || window.location.hash === "#zh") return "zh-Hans";
+    if (window.location.hash === "#es") return "es";
     try {
       var saved = window.localStorage.getItem(STORAGE_KEY);
-      if (saved === "en" || saved === "zh-Hans" || saved === "zh-Hant") return saved;
+      if (saved === "en" || saved === "es" || saved === "zh-Hans" || saved === "zh-Hant") return saved;
     } catch (e) {}
     return "en";
   }
 
   function uiSuffix() {
-    return state.lang === "en" ? "en" : "zh";
+    return state.lang === "en" || state.lang === "es" ? "en" : "zh";
   }
 
   function renderCarousel() {

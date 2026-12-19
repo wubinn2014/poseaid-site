@@ -279,6 +279,30 @@ body.pa-body {
   text-align: center;
 }
 
+/* ── 10-Language Pills under Hero Subtitle ──────────────── */
+.pa-lang-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 680px;
+  margin: 18px auto 0;
+}
+
+.pa-lang-pill {
+  display: inline-flex;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  box-shadow: 0 1px 4px rgba(28, 51, 68, 0.04);
+  line-height: 1.3;
+}
+
 /* ── Store Badges ───────────────────────────────────────── */
 .pa-badges {
   display: flex;
