@@ -3,80 +3,400 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PoseAid Support</title>
-<meta name="description" content="Support for PoseAid, the live photo pose and composition coach for iPhone.">
+<title>PoseAid — Your Pocket Photo Pose &amp; Composition Coach</title>
+<meta name="description" content="Stop freezing in front of the camera. Pick from 766 reference poses, follow the live on-screen outline, and hear real-time voice coaching in 10 languages. Free to try, one-time $0.99 unlock.">
+<meta name="apple-itunes-app" content="app-id=6840150526">
+<meta property="og:title" content="PoseAid — Your Pocket Photo Pose &amp; Composition Coach">
+<meta property="og:description" content="766 reference poses, live on-screen outlines, and real-time voice coaching in 10 languages. Free to try, one-time $0.99 unlock. No subscription.">
+<meta property="og:image" content="https://wubinn2014.github.io/poseaid-site/assets/hero-bg.jpg">
+<meta property="og:url" content="https://wubinn2014.github.io/poseaid-site/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PoseAid — Your Pocket Photo Pose &amp; Composition Coach">
+<meta name="twitter:description" content="766 reference poses, live on-screen outlines, and real-time voice coaching in 10 languages. Free to try, one-time $0.99 unlock.">
+<meta name="twitter:image" content="https://wubinn2014.github.io/poseaid-site/assets/hero-bg.jpg">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-  <header>
-    <img src="icon.png" alt="PoseAid icon">
-    <h1>PoseAid Support</h1>
-  </header>
-  <nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a><a href="#zh">中文</a></nav>
+<body class="pa-body">
+<div class="poseaid-landing">
 
-  <p>PoseAid helps you take better photos of people. Pick a pose, follow the on-screen outline and voice tips, and get live composition hints such as thirds, headroom and level.</p>
+  <!-- Sticky Morphing Navbar -->
+  <div class="pa-nav-wrap" id="pa-nav-wrap">
+    <nav class="pa-nav" aria-label="Main navigation">
+      <a href="#" class="pa-brand">
+        <img src="icon.png" alt="PoseAid">
+        <span data-i18n="brand">PoseAid</span>
+      </a>
 
-  <div class="card">
-    <strong>Contact</strong><br>
-    Questions, bugs or feedback: <a href="mailto:dev@jyda.app">dev@jyda.app</a><br>
-    <span class="muted">We usually reply within 2 business days.</span>
+      <div class="pa-nav-links">
+        <a href="#how-it-works" data-i18n="navHow">How it works</a>
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="#support" data-i18n="navSupport">Support</a>
+      </div>
+
+      <div class="pa-nav-actions">
+        <div class="pa-lang-group" role="group" aria-label="Language switcher">
+          <button type="button" class="pa-lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="pa-lang-btn" data-lang="zh-Hans">简</button>
+          <button type="button" class="pa-lang-btn" data-lang="zh-Hant">繁</button>
+        </div>
+        <a href="https://apps.apple.com/app/poseaid/id6840150526" class="pa-cta-pill" target="_blank" rel="noreferrer" data-i18n="navCta">Get App</a>
+      </div>
+    </nav>
   </div>
 
-  <h2>Frequently asked questions</h2>
+  <!-- Hero -->
+  <header class="pa-hero">
+    <h1 class="pa-h1">
+      <span data-i18n="h1Pre">Look natural in every photo, </span><em data-i18n="h1Em">effortlessly</em>
+    </h1>
+    <p class="pa-sub" data-i18n-html="heroSub">
+      No more freezing up or wondering what to do with your hands.<br>Pick a pose, follow the live outline, and let your iPhone coach you out loud in 10 languages.
+    </p>
 
-  <h3>How do I unlock all poses?</h3>
-  <p>30 poses are free. Tap any pose with a lock icon, or the unlock button in Settings (the gear icon), then tap <em>Unlock All</em>. It is a one-time purchase: no subscription.</p>
-
-  <h3>I bought the unlock but poses are locked on my new iPhone.</h3>
-  <p>Open the paywall and tap <em>Restore Purchases</em>. Make sure you are signed in with the same Apple Account you used to buy. If Family Sharing is on, family members can use the purchase too.</p>
-
-  <h3>How do I get a refund?</h3>
-  <p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-
-  <h3>The camera shows a black screen.</h3>
-  <p>Go to <em>Settings › Privacy &amp; Security › Camera</em> and turn on PoseAid.</p>
-
-  <h3>Photos are not saved.</h3>
-  <p>Go to <em>Settings › Privacy &amp; Security › Photos › PoseAid</em> and allow adding photos.</p>
-
-  <h3>Can I change the language or turn off voice tips?</h3>
-  <p>Yes. Tap the gear icon: the globe switches among 10 languages, and the speaker icon turns voice tips on or off.</p>
-
-  <h3>Does PoseAid upload my photos?</h3>
-  <p>No. Everything runs on your iPhone. See the <a href="privacy.html">Privacy Policy</a>.</p>
-
-  <hr>
-
-  <section id="zh" lang="zh-Hans">
-    <h1>PoseAid 支持</h1>
-    <p>PoseAid 帮你给人拍出更好看的照片：选一个姿势，跟着屏幕上的轮廓和语音提示摆好，同时获得三分线、头顶留白、水平等实时构图建议。</p>
-
-    <div class="card">
-      <strong>联系我们</strong><br>
-      问题、Bug 或建议：<a href="mailto:dev@jyda.app">dev@jyda.app</a><br>
-      <span class="muted">一般 2 个工作日内回复。</span>
+    <div class="pa-badges">
+      <a href="https://apps.apple.com/app/poseaid/id6840150526" class="pa-store-btn" target="_blank" rel="noreferrer">
+        <svg width="20" height="24" viewBox="0 0 20 24" fill="currentColor" aria-hidden="true"><path d="M16.52 12.64c-.02-2.18 1.78-3.23 1.86-3.28-1.02-1.49-2.6-1.69-3.16-1.71-1.33-.14-2.62.79-3.3.79-.69 0-1.73-.77-2.85-.75-1.46.02-2.82.86-3.57 2.17-1.53 2.65-.39 6.57 1.09 8.72.73 1.05 1.59 2.23 2.73 2.19 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.86.69 1.19-.02 1.94-1.07 2.66-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.34-.9-2.37-3.51zM14.34 6.23c.61-.74 1.02-1.76.91-2.78-.88.04-1.95.59-2.58 1.32-.56.65-1.05 1.7-.92 2.7.98.08 1.98-.5 2.59-1.24z"/></svg>
+        <span>
+          <span class="pa-store-small" data-i18n="ctaSmall">Download on the</span>
+          <span class="pa-store-big" data-i18n="ctaBig">App Store for iPhone</span>
+        </span>
+      </a>
+      <a href="#download" class="pa-store-btn secondary">
+        <span class="pa-store-big" data-i18n="ctaScan">Scan QR Code</span>
+      </a>
     </div>
+    <p class="pa-hero-note" data-i18n="heroNote">30 poses free · One-time $0.99 unlock for all 766 poses · No subscription · 100% on-device</p>
 
-    <h2>常见问题</h2>
-    <h3>怎么解锁全部姿势？</h3>
-    <p>30 个姿势免费。点任意带锁的姿势，或设置（齿轮图标）里的解锁按钮，再点「解锁全部」。一次购买，不是订阅。</p>
-    <h3>换了新手机，已购买的姿势又被锁了？</h3>
-    <p>打开付费页面，点「恢复购买」。请确认登录的是当初购买时的 Apple 账户。开启家人共享后，家庭成员也可以使用。</p>
-    <h3>怎么退款？</h3>
-    <p>购买由 Apple 处理，请在 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 申请退款。</p>
-    <h3>相机画面是黑的？</h3>
-    <p>前往「设置 › 隐私与安全性 › 相机」，打开 PoseAid。</p>
-    <h3>照片没有保存？</h3>
-    <p>前往「设置 › 隐私与安全性 › 照片 › PoseAid」，允许添加照片。</p>
-    <h3>能换语言或关掉语音吗？</h3>
-    <p>可以。点齿轮图标：地球图标可在 10 种语言间切换，喇叭图标开关语音提示。</p>
-    <h3>PoseAid 会上传我的照片吗？</h3>
-    <p>不会。所有处理都在你的 iPhone 上完成，详见<a href="privacy.html#zh">隐私政策</a>。</p>
+    <div class="pa-hero-stage">
+      <img src="assets/hero-bg.jpg" alt="PoseAid outdoor portrait" class="pa-hero-bg">
+      <div class="pa-hero-scrim"></div>
+      <div class="pa-hero-phone">
+        <img id="pa-hero-ui" src="assets/ui-auto-en.jpg" alt="PoseAid live pose camera">
+      </div>
+      <span class="pa-sticker s1">✨ <span data-i18n="sticker1">766 ready poses</span></span>
+      <span class="pa-sticker s2">🎙️ <span data-i18n="sticker2">Live voice coaching</span></span>
+      <span class="pa-sticker s3">🌍 <span data-i18n="sticker3">10 languages</span></span>
+      <span class="pa-sticker s4">🔒 <span data-i18n="sticker4">100% on-device</span></span>
+    </div>
+  </header>
+
+  <!-- 3-Step Visual Grid -->
+  <section class="pa-section" id="how-it-works">
+    <h2 class="pa-h2">
+      <span data-i18n="stepsH2Pre">Three steps to </span><em data-i18n="stepsH2Em">magazine-worthy shots</em>
+    </h2>
+    <p class="pa-sub" data-i18n="stepsSub">Whether you're shooting solo on a tripod, taking a couple's photo on vacation, or wrangling the whole family.</p>
+
+    <div class="pa-reveal-grid">
+      <article class="pa-reveal-card">
+        <div class="pa-reveal-img-wrap">
+          <img src="assets/card-solo.jpg" alt="Pick a solo pose">
+          <span class="pa-round-pill" data-i18n="step1Pill">Step 1 · Pick</span>
+        </div>
+        <div class="pa-reveal-body">
+          <h3 data-i18n="step1Title">Browse 766 curated poses</h3>
+          <p data-i18n="step1Desc">Filter by standing, sitting, leaning, solo, couple, or group — and find a flattering idea in seconds.</p>
+        </div>
+      </article>
+
+      <article class="pa-reveal-card">
+        <div class="pa-reveal-img-wrap">
+          <img src="assets/card-couple.jpg" alt="Align couple pose">
+          <span class="pa-round-pill" data-i18n="step2Pill">Step 2 · Align</span>
+        </div>
+        <div class="pa-reveal-body">
+          <h3 data-i18n="step2Title">Follow the live outline</h3>
+          <p data-i18n="step2Desc">Match the pose outline right on the camera screen with real-time thirds, headroom, and horizon level guides.</p>
+        </div>
+      </article>
+
+      <article class="pa-reveal-card">
+        <div class="pa-reveal-img-wrap">
+          <img src="assets/card-family.jpg" alt="Voice coaching family shot">
+          <span class="pa-round-pill" data-i18n="step3Pill">Step 3 · Listen &amp; Snap</span>
+        </div>
+        <div class="pa-reveal-body">
+          <h3 data-i18n="step3Title">Hear live voice coaching</h3>
+          <p data-i18n="step3Desc">Your iPhone speaks gentle cues out loud — “step back a little”, “raise your left arm” — so everyone nails the shot.</p>
+        </div>
+      </article>
+    </div>
   </section>
 
-  <footer>© 2026 Bin Wu · PoseAid</footer>
-</main>
+  <!-- Feature Showcase Stage (Center Phone + 4 Tilted Tactile Cards) -->
+  <section class="pa-section" id="features">
+    <h2 class="pa-h2">
+      <span data-i18n="featH2Pre">Built for the moment </span><em data-i18n="featH2Em">before the shutter</em>
+    </h2>
+    <p class="pa-sub" data-i18n="featSub">No editing guesswork afterwards. Everything you need to direct yourself — or whoever is holding your phone.</p>
+
+    <div class="pa-stage-flank">
+      <div class="pa-flank-card c1">
+        <img src="assets/card-solo.jpg" alt="Standing & dynamic poses">
+        <div class="pa-flank-tag" data-i18n="f1Tag">Pose Library</div>
+        <h3 class="pa-flank-title" data-i18n="f1Title">766 Reference Poses</h3>
+        <p class="pa-flank-desc" data-i18n="f1Desc">Organized by body position, outfit, props, and number of people.</p>
+      </div>
+
+      <div class="pa-flank-card c2">
+        <img src="assets/card-sit.jpg" alt="Sitting poses">
+        <div class="pa-flank-tag" data-i18n="f2Tag">Live Guides</div>
+        <h3 class="pa-flank-title" data-i18n="f2Title">Outline &amp; Framing</h3>
+        <p class="pa-flank-desc" data-i18n="f2Desc">Thirds grid, headroom balance, and horizon level baked in.</p>
+      </div>
+
+      <div class="pa-device">
+        <img id="pa-flank-ui" src="assets/ui-couple-en.jpg" alt="PoseAid couple pose outline">
+      </div>
+
+      <div class="pa-flank-card c3">
+        <img src="assets/card-couple.jpg" alt="Couple & travel shots">
+        <div class="pa-flank-tag" data-i18n="f3Tag">Voice Coach</div>
+        <h3 class="pa-flank-title" data-i18n="f3Title">10 Spoken Languages</h3>
+        <p class="pa-flank-desc" data-i18n="f3Desc">Switch effortlessly between English, 中文, Français, Español, 日本語, 한국어 &amp; more.</p>
+      </div>
+
+      <div class="pa-flank-card c4">
+        <img src="assets/card-family.jpg" alt="Family & group shots">
+        <div class="pa-flank-tag" data-i18n="f4Tag">No Subscription</div>
+        <h3 class="pa-flank-title" data-i18n="f4Title">$0.99 One-Time</h3>
+        <p class="pa-flank-desc" data-i18n="f4Desc">Try 30 poses free, unlock all 766 forever with Family Sharing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principle Divider Strip -->
+  <div class="pa-principle-strip">
+    <div class="pa-principle-label">
+      <span>🎯</span>
+      <span data-i18n="principleLabel">Why we built PoseAid</span>
+    </div>
+    <p class="pa-principle-text" data-i18n="principleText">Most photo-pose apps lock basic ideas behind a $9.99/week subscription or ask you to upload photos to a server. PoseAid keeps it simple, honest, and completely private — real-time coaching right on your iPhone for a single $0.99 unlock.</p>
+  </div>
+
+  <!-- Privacy & Pricing Twin Cards -->
+  <section class="pa-section" id="privacy">
+    <h2 class="pa-h2">
+      <span data-i18n="privH2Pre">Your photos stay </span><em data-i18n="privH2Em">yours alone</em>
+    </h2>
+    <p class="pa-sub" data-i18n="privSub">No accounts, no cloud uploads, no analytics trackers — ever.</p>
+
+    <div class="pa-privacy-stack">
+      <div class="pa-privacy-card">
+        <div class="pa-privacy-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#eb732f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="11" width="16" height="10" rx="3"></rect>
+            <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+          </svg>
+        </div>
+        <div>
+          <h3 data-i18n="p1Title">100% on-device processing</h3>
+          <p data-i18n-html="p1Desc">Pose matching, live outlines, framing cues, and voice coaching run strictly on your iPhone. Zero photos leave your device. Read our <a class="pa-inline-link" href="privacy.html">Privacy Policy</a>.</p>
+        </div>
+      </div>
+
+      <div class="pa-privacy-card">
+        <div class="pa-privacy-icon alt" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1c3344" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+        </div>
+        <div>
+          <h3 data-i18n="p2Title">One-time $0.99 unlock, no subscriptions</h3>
+          <p data-i18n="p2Desc">Start free with 30 poses across every category. Love it? Unlock all 766 poses (plus future additions) forever with a single non-consumable purchase — Family Sharing included.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 5-Screen Carousel -->
+  <section class="pa-section">
+    <h2 class="pa-h2">
+      <span data-i18n="walkH2Pre">Take a quick </span><em data-i18n="walkH2Em">look inside</em>
+    </h2>
+    <p class="pa-sub" data-i18n="walkSub">Click the side screens or dots to preview every key moment in PoseAid.</p>
+
+    <div class="pa-carousel-wrap">
+      <div class="pa-carousel-stage">
+        <button type="button" class="pa-carousel-side" id="pa-car-prev" aria-label="Previous screen">
+          <img id="pa-car-prev-img" src="assets/ui-sit-en.jpg" alt="Previous screen">
+        </button>
+
+        <div class="pa-carousel-center">
+          <img id="pa-car-active-img" src="assets/ui-auto-en.jpg" alt="PoseAid screen preview">
+        </div>
+
+        <button type="button" class="pa-carousel-side" id="pa-car-next" aria-label="Next screen">
+          <img id="pa-car-next-img" src="assets/ui-couple-en.jpg" alt="Next screen">
+        </button>
+      </div>
+
+      <div class="pa-carousel-caption">
+        <strong id="pa-car-title">Smart Pose Camera</strong>
+        <span id="pa-car-desc">Pick a pose and line up with the real-time on-screen outline.</span>
+      </div>
+
+      <div class="pa-dots" role="tablist" aria-label="App screens" id="pa-car-dots">
+        <button type="button" class="pa-dot active" data-slide="0" aria-label="Screen 1"></button>
+        <button type="button" class="pa-dot" data-slide="1" aria-label="Screen 2"></button>
+        <button type="button" class="pa-dot" data-slide="2" aria-label="Screen 3"></button>
+        <button type="button" class="pa-dot" data-slide="3" aria-label="Screen 4"></button>
+        <button type="button" class="pa-dot" data-slide="4" aria-label="Screen 5"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- QR Phone + Speckled Paper Notes -->
+  <section class="pa-section" id="download">
+    <h2 class="pa-h2">
+      <span data-i18n="qrH2Pre">Ready for your </span><em data-i18n="qrH2Em">best photo yet?</em>
+    </h2>
+    <p class="pa-sub" data-i18n="qrSub">Scan with your iPhone camera or tap below to open PoseAid on the App Store.</p>
+
+    <div class="pa-qr-stage">
+      <div class="pa-note-card n1">
+        <p data-i18n="n1Text">“I always froze when my partner took vacation photos. Now the phone literally talks me into the pose.”</p>
+        <span data-i18n="n1Tag">Solo &amp; Travel</span>
+      </div>
+
+      <div class="pa-note-card n2">
+        <p data-i18n="n2Text">“Having the outline right on the camera screen makes couple shots ten times faster and way less awkward.”</p>
+        <span data-i18n="n2Tag">Couple Shots</span>
+      </div>
+
+      <div class="pa-qr-phone">
+        <div class="pa-qr-screen">
+          <div class="pa-qr-app">
+            <img src="icon.png" alt="PoseAid">
+            <span>PoseAid</span>
+          </div>
+          <img class="qr-code" src="assets/qr-appstore.png" alt="Scan to download PoseAid on the App Store">
+          <p class="pa-qr-hint" data-i18n="qrHint">Point your iPhone camera to install</p>
+          <a href="https://apps.apple.com/app/poseaid/id6840150526" class="pa-qr-link" target="_blank" rel="noreferrer" data-i18n="qrBtn">Open App Store</a>
+        </div>
+      </div>
+
+      <div class="pa-note-card n3">
+        <p data-i18n="n3Text">“10 spoken languages — including English, Chinese, Japanese, Korean, French, and Spanish.”</p>
+        <span data-i18n="n3Tag">Multilingual Voice</span>
+      </div>
+
+      <div class="pa-note-card n4">
+        <p data-i18n="n4Text">“Finally a camera helper with zero subscriptions, zero sign-ups, and zero tracking.”</p>
+        <span data-i18n="n4Tag">$0.99 One-Time</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion & Support -->
+  <section class="pa-section" id="faq">
+    <h2 class="pa-h2">
+      <span data-i18n="faqH2Pre">Questions? </span><em data-i18n="faqH2Em">We've got answers.</em>
+    </h2>
+    <p class="pa-sub" data-i18n="faqSub">Everything you need to know about PoseAid, unlocking, and privacy.</p>
+
+    <div class="pa-faq-list" id="pa-faq-list">
+      <div class="pa-faq-item open">
+        <button type="button" class="pa-faq-q" aria-expanded="true">
+          <span data-i18n="fq0">How do I unlock all poses?</span>
+          <span class="pa-faq-plus" aria-hidden="true">+</span>
+        </button>
+        <p class="pa-faq-a" data-i18n="fa0">30 poses are free. Tap any pose with a lock icon, or the unlock button in Settings (the gear icon), then tap Unlock All. It is a one-time $0.99 purchase — no subscription.</p>
+      </div>
+
+      <div class="pa-faq-item">
+        <button type="button" class="pa-faq-q" aria-expanded="false">
+          <span data-i18n="fq1">I bought the unlock, but poses are locked on my new iPhone.</span>
+          <span class="pa-faq-plus" aria-hidden="true">+</span>
+        </button>
+        <p class="pa-faq-a" data-i18n="fa1">Open the paywall and tap Restore Purchases. Make sure you are signed in with the same Apple Account used to buy. With Family Sharing on, family members can use the unlock too.</p>
+      </div>
+
+      <div class="pa-faq-item">
+        <button type="button" class="pa-faq-q" aria-expanded="false">
+          <span data-i18n="fq2">How do I request a refund?</span>
+          <span class="pa-faq-plus" aria-hidden="true">+</span>
+        </button>
+        <p class="pa-faq-a" data-i18n-html="fa2">Purchases are handled by Apple. You can request a refund anytime at <a class="pa-inline-link" href="https://reportaproblem.apple.com" target="_blank" rel="noreferrer">reportaproblem.apple.com</a>.</p>
+      </div>
+
+      <div class="pa-faq-item">
+        <button type="button" class="pa-faq-q" aria-expanded="false">
+          <span data-i18n="fq3">The camera shows a black screen or photos aren't saved.</span>
+          <span class="pa-faq-plus" aria-hidden="true">+</span>
+        </button>
+        <p class="pa-faq-a" data-i18n="fa3">Go to Settings › Privacy &amp; Security › Camera and enable PoseAid. To save shots, check Settings › Privacy &amp; Security › Photos › PoseAid and allow adding photos.</p>
+      </div>
+
+      <div class="pa-faq-item">
+        <button type="button" class="pa-faq-q" aria-expanded="false">
+          <span data-i18n="fq4">Can I switch languages or turn off voice tips?</span>
+          <span class="pa-faq-plus" aria-hidden="true">+</span>
+        </button>
+        <p class="pa-faq-a" data-i18n="fa4">Yes. Tap the gear icon inside the app: the globe switches among 10 languages, and the speaker toggles voice coaching on or off.</p>
+      </div>
+
+      <div class="pa-faq-item">
+        <button type="button" class="pa-faq-q" aria-expanded="false">
+          <span data-i18n="fq5">Does PoseAid upload my photos?</span>
+          <span class="pa-faq-plus" aria-hidden="true">+</span>
+        </button>
+        <p class="pa-faq-a" data-i18n-html="fa5">No. Everything runs locally on your iPhone with zero data collection. See our full <a class="pa-inline-link" href="privacy.html">Privacy Policy</a>.</p>
+      </div>
+    </div>
+
+    <div class="pa-support-card" id="support">
+      <div>
+        <strong data-i18n="supportTitle">Need help or have a pose request?</strong>
+        <p data-i18n="supportDesc">Questions, bugs, or feedback? We usually reply within 2 business days.</p>
+      </div>
+      <a class="pa-support-btn" href="mailto:dev@jyda.app">dev@jyda.app</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="pa-footer">
+    <div class="pa-footer-col">
+      <a href="#" class="pa-brand">
+        <img src="icon.png" alt="PoseAid">
+        <span data-i18n="brand">PoseAid</span>
+      </a>
+      <p class="pa-copy" data-i18n="footerTag">Your pocket photo pose &amp; composition coach for iPhone.</p>
+      <p class="pa-copy">© 2026 Bin Wu · PoseAid</p>
+    </div>
+
+    <div class="pa-footer-col">
+      <h4 data-i18n="footerDownload">Download</h4>
+      <ul>
+        <li><a href="https://apps.apple.com/app/poseaid/id6840150526" target="_blank" rel="noreferrer">App Store (iPhone)</a></li>
+        <li><a href="#download" data-i18n="footerQr">QR Code</a></li>
+      </ul>
+    </div>
+
+    <div class="pa-footer-col">
+      <h4 data-i18n="footerSupportCol">Support</h4>
+      <ul>
+        <li><a href="#faq" data-i18n="footerFaq">FAQ</a></li>
+        <li><a href="#support" data-i18n="footerContact">Contact Support</a></li>
+        <li><a href="mailto:dev@jyda.app">dev@jyda.app</a></li>
+      </ul>
+    </div>
+
+    <div class="pa-footer-col">
+      <h4 data-i18n="footerLegal">Legal</h4>
+      <ul>
+        <li><a href="privacy.html" data-i18n="footerPrivacy">Privacy Policy</a></li>
+        <li><a href="https://reportaproblem.apple.com" target="_blank" rel="noreferrer" data-i18n="footerRefund">Apple Refunds</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</div>
+<script src="app.js" defer></script>
 </body>
 </html>
