@@ -112,6 +112,324 @@
       footerPrivacy: "Privacy Policy",
       footerRefund: "Apple Refunds"
     },
+    fr: {
+      htmlLang: "fr",
+      brand: "PoseAid",
+      navHow: "Comment ça marche",
+      navFeatures: "Fonctions",
+      navPrivacy: "Confidentialité",
+      navFaq: "FAQ",
+      navSupport: "Support",
+      navCta: "Télécharger",
+      h1Pre: "Soyez naturel sur chaque photo, ",
+      h1Em: "sans effort",
+      heroSub: "Fini de figer devant l'objectif ou d'hésiter quoi faire de vos mains.<br>Choisissez une pose, suivez la silhouette en direct et laissez votre iPhone vous guider à voix haute en 10 langues.",
+      ctaSmall: "Télécharger dans",
+      ctaBig: "l'App Store (iPhone)",
+      ctaScan: "Scanner le QR code",
+      heroNote: "30 poses gratuites · Achat unique pour débloquer les 766 poses · Sans abonnement · 100 % sur l'appareil",
+      sticker1: "766 poses prêtes",
+      sticker2: "Coaching vocal en direct",
+      sticker3: "10 langues",
+      sticker4: "100 % hors ligne",
+      stepsH2Pre: "Trois étapes pour des ",
+      stepsH2Em: "photos réussies",
+      stepsSub: "En solo sur trépied, en couple en voyage ou avec toute la famille, plus besoin d'improviser.",
+      step1Pill: "Étape 1 · Choisir",
+      step1Title: "Parcourez 766 poses",
+      step1Desc: "Filtrez par debout, assis, appuyé, solo, couple ou groupe et trouvez l'idée idéale en quelques secondes.",
+      step2Pill: "Étape 2 · Aligner",
+      step2Title: "Suivez la silhouette en direct",
+      step2Desc: "Alignez-vous sur la silhouette à l'écran avec la règle des tiers, l'espace au-dessus de la tête et le niveau d'horizon.",
+      step3Pill: "Étape 3 · Écouter & déclencher",
+      step3Title: "Profitez du coaching vocal",
+      step3Desc: "Votre iPhone vous guide à voix haute — « reculez un peu », « levez le bras gauche » — pour réussir la prise du premier coup.",
+      featH2Pre: "Pensé pour l'instant ",
+      featH2Em: "avant le déclic",
+      featSub: "Plus besoin de rattraper en retouche. Tout ce qu'il faut pour vous diriger — ou guider la personne qui tient le téléphone.",
+      f1Tag: "Bibliothèque",
+      f1Title: "766 poses de référence",
+      f1Desc: "Classées par posture, tenue, accessoires et nombre de personnes.",
+      f2Tag: "Guides en direct",
+      f2Title: "Silhouette & cadrage",
+      f2Desc: "Grille des tiers, équilibre du haut et niveau d'horizon intégrés.",
+      f3Tag: "Coach vocal",
+      f3Title: "10 langues parlées",
+      f3Desc: "Passez facilement du français à l'anglais, chinois, espagnol, japonais, coréen et plus.",
+      f4Tag: "Sans abonnement",
+      f4Title: "Achat unique à vie",
+      f4Desc: "Essayez 30 poses gratuitement, puis débloquez les 766 avec le Partage familial.",
+      principleLabel: "Pourquoi PoseAid",
+      principleText: "La plupart des apps de poses cachent des idées basiques derrière un abonnement hebdomadaire ou envoient vos photos sur un serveur. PoseAid reste simple, honnête et 100 % privé : un coaching en direct sur votre iPhone pour un seul achat unique.",
+      privH2Pre: "Vos photos restent ",
+      privH2Em: "strictement privées",
+      privSub: "Aucun compte, aucun envoi vers le cloud, aucun suivi analytique.",
+      p1Title: "Traitement 100 % sur votre iPhone",
+      p1Desc: "Les silhouettes, les repères de cadrage et le coaching vocal tournent uniquement en local. Aucune photo ne quitte votre téléphone. Voir notre <a class=\"pa-inline-link\" href=\"privacy.html\">Politique de confidentialité</a>.",
+      p2Title: "Achat unique, sans abonnement",
+      p2Desc: "Commencez gratuitement avec 30 poses dans toutes les catégories. Débloquez ensuite les 766 poses (et les futurs ajouts) à vie avec un seul achat, compatible avec le Partage familial.",
+      walkH2Pre: "Aperçu rapide ",
+      walkH2Em: "de l'application",
+      walkSub: "Cliquez sur les écrans latéraux ou les points pour parcourir PoseAid.",
+      slides: [
+        { title: "Caméra de poses intelligente", desc: "Choisissez une pose et alignez-vous sur la silhouette en direct." },
+        { title: "Poses assises et naturelles", desc: "Filtrez par debout, assis, tenue ou accessoires en un geste." },
+        { title: "Couples et groupes", desc: "Coordonnez deux personnes ou plus avec des silhouettes claires." },
+        { title: "10 langues vocales", desc: "Changez la voix et l'interface instantanément dans l'app." },
+        { title: "Déblocage unique", desc: "30 poses gratuites. Les 766 poses à vie en un seul achat, sans abonnement." }
+      ],
+      qrH2Pre: "Prêt pour votre ",
+      qrH2Em: "plus belle photo ?",
+      qrSub: "Scannez avec la caméra de votre iPhone ou appuyez ci-dessous pour ouvrir l'App Store.",
+      n1Text: "« Je figeais toujours pendant les photos de vacances. Maintenant mon iPhone me guide à voix haute. »",
+      n1Tag: "Solo & voyage",
+      n2Text: "« Avoir la silhouette directement sur la caméra rend les photos de couple dix fois plus rapides. »",
+      n2Tag: "Photos de couple",
+      n3Text: "« 10 langues parlées — dont français, anglais, chinois, japonais, coréen et espagnol. »",
+      n3Tag: "Voix multilingue",
+      n4Text: "« Enfin un outil photo sans abonnement, sans inscription et sans traçage. »",
+      n4Tag: "Achat unique",
+      qrHint: "Pointez votre caméra iPhone pour installer",
+      qrBtn: "Ouvrir l'App Store",
+      faqH2Pre: "Des questions ? ",
+      faqH2Em: "Voici les réponses.",
+      faqSub: "Tout savoir sur PoseAid, le déblocage unique et votre vie privée.",
+      fq0: "Comment débloquer toutes les poses ?",
+      fa0: "30 poses sont gratuites. Touchez une pose verrouillée ou le bouton de déblocage dans les réglages (roue dentée), puis Tout débloquer. C'est un achat unique, sans abonnement.",
+      fq1: "J'ai acheté le déblocage, mais les poses sont verrouillées sur mon nouvel iPhone.",
+      fa1: "Ouvrez l'écran d'achat et appuyez sur Restaurer les achats avec le même compte Apple. Avec le Partage familial, vos proches en profitent aussi.",
+      fq2: "Comment demander un remboursement ?",
+      fa2: "Les achats sont gérés par Apple. Rendez-vous sur <a class=\"pa-inline-link\" href=\"https://reportaproblem.apple.com\" target=\"_blank\" rel=\"noreferrer\">reportaproblem.apple.com</a>.",
+      fq3: "La caméra est noire ou les photos ne s'enregistrent pas.",
+      fa3: "Allez dans Réglages › Confidentialité et sécurité › Appareil photo pour activer PoseAid, et dans Photos › PoseAid pour autoriser l'ajout.",
+      fq4: "Puis-je changer de langue ou couper la voix ?",
+      fa4: "Oui. Touchez la roue dentée dans l'app : le globe change parmi 10 langues et le haut-parleur active ou coupe le coaching vocal.",
+      fq5: "PoseAid envoie-t-il mes photos sur internet ?",
+      fa5: "Non. Tout reste en local sur votre iPhone, sans aucune collecte de données. Voir notre <a class=\"pa-inline-link\" href=\"privacy.html\">Politique de confidentialité</a>.",
+      supportTitle: "Besoin d'aide ou d'une idée de pose ?",
+      supportDesc: "Questions, bugs ou suggestions : nous répondons généralement sous 2 jours ouvrés.",
+      footerTag: "Votre coach de pose et de cadrage photo sur iPhone.",
+      footerDownload: "Télécharger",
+      footerQr: "Code QR",
+      footerSupportCol: "Support",
+      footerFaq: "FAQ",
+      footerContact: "Contacter le support",
+      footerLegal: "Mentions",
+      footerPrivacy: "Confidentialité",
+      footerRefund: "Remboursements Apple"
+    },
+    ja: {
+      htmlLang: "ja",
+      brand: "PoseAid",
+      navHow: "使い方",
+      navFeatures: "機能",
+      navPrivacy: "プライバシー",
+      navFaq: "よくある質問",
+      navSupport: "サポート",
+      navCta: "入手する",
+      h1Pre: "どんな写真でも、",
+      h1Em: "自然な笑顔に",
+      heroSub: "「自然に立って」と言われて固まる悩みはもう卒業。<br>ポーズを選んで輪郭線に合わせるだけ。10言語のリアルタイム音声コーチが導きます。",
+      ctaSmall: "App Store で",
+      ctaBig: "iPhone 版を入手",
+      ctaScan: "QRコードをスキャン",
+      heroNote: "30種は無料 · 買い切りで全766種を永久アンロック · サブスクなし · 端末内で完結",
+      sticker1: "766種の厳選ポーズ",
+      sticker2: "ライブ音声コーチ",
+      sticker3: "10言語対応",
+      sticker4: "100% 端末内処理",
+      stepsH2Pre: "たった3ステップで",
+      stepsH2Em: "雑誌みたいな一枚に",
+      stepsSub: "三脚のソロ撮影も、旅行のカップル写真も、家族写真も、もう迷いません。",
+      step1Pill: "ステップ 1 · 選ぶ",
+      step1Title: "766種のポーズを探索",
+      step1Desc: "立ち姿・座り・壁寄り・ソロ・カップル・グループから数秒で見つかります。",
+      step2Pill: "ステップ 2 · 合わせる",
+      step2Title: "ライブ輪郭線にフィット",
+      step2Desc: "カメラ画面の輪郭に合わせながら、三分割線・頭上の余白・水平もリアルタイム確認。",
+      step3Pill: "ステップ 3 · 聞いて撮る",
+      step3Title: "音声ガイドが現場指示",
+      step3Desc: "「少し下がって」「左腕をもう少し上げて」と声で教えてくれるから、誰でも一発で決まります。",
+      featH2Pre: "シャッターを押す",
+      featH2Em: "その瞬間のために",
+      featSub: "撮った後の編集でごまかす必要なし。自分でも、撮影役の相手でもすぐ使えます。",
+      f1Tag: "ポーズ集",
+      f1Title: "766種の参考ポーズ",
+      f1Desc: "体勢・コーデ・小物・人数別にすぐ絞り込めます。",
+      f2Tag: "ライブガイド",
+      f2Title: "輪郭線＆構図チェック",
+      f2Desc: "三分割線、頭上の余白、水平ガイドを標準搭載。",
+      f3Tag: "音声コーチ",
+      f3Title: "10言語の音声案内",
+      f3Desc: "日本語・英語・中国語・フランス語・スペイン語・韓国語など瞬時に切替。",
+      f4Tag: "サブスクなし",
+      f4Title: "1回限りの買い切り",
+      f4Desc: "30種を無料体験。買い切りで全766種＋ファミリー共有に対応。",
+      principleLabel: "PoseAid を作った理由",
+      principleText: "多くのポーズアプリは高額な週額サブスクやクラウド送信を求めます。PoseAid はシンプルで誠実、完全ローカル。1回の買い切りで、あなたの iPhone が専属コーチになります。",
+      privH2Pre: "あなたの写真は、",
+      privH2Em: "ずっと手元に",
+      privSub: "アカウント登録なし、クラウド送信なし、トラッキング一切なし。",
+      p1Title: "100% iPhone 内でローカル処理",
+      p1Desc: "ポーズ検出・輪郭表示・構図ヒント・音声コーチはすべて端末内で完結します。写真が外部に送信されることはありません。<a class=\"pa-inline-link\" href=\"privacy.html\">プライバシーポリシー</a>",
+      p2Title: "買い切りで永久利用・サブスクなし",
+      p2Desc: "まずは全カテゴリから30種類を無料で。気に入ったら1回限りの購入で全766種（今後の追加分含む）を永久アンロック。ファミリー共有対応。",
+      walkH2Pre: "アプリ画面を",
+      walkH2Em: "チェック",
+      walkSub: "左右の画面または下のドットをクリックしてプレビューできます。",
+      slides: [
+        { title: "スマートポーズカメラ", desc: "参考ポーズを選び、画面のライブ輪郭に合わせて撮影。" },
+        { title: "座り＆自然体ショット", desc: "立ち・座り・服装・小物をワンタップでフィルター。" },
+        { title: "カップル＆グループ", desc: "2人以上の並び方も分かりやすい輪郭線でバッチリ。" },
+        { title: "10言語の音声コーチ", desc: "アプリ内でUIと音声言語を瞬時に切り替え。" },
+        { title: "買い切りアンロック", desc: "30種無料。1回購入で全766種を永久に、サブスクなし。" }
+      ],
+      qrH2Pre: "最高の1枚を",
+      qrH2Em: "今すぐ撮ろう",
+      qrSub: "iPhone カメラでスキャンするか、下のボタンから App Store を開いてください。",
+      n1Text: "「旅行先でいつも固まっていたのに、スマホが声で案内してくれるから自然に笑える！」",
+      n1Tag: "ソロ＆旅行",
+      n2Text: "「画面に輪郭が出るだけで、カップル写真の撮影が10倍スムーズになった。」",
+      n2Tag: "カップル撮影",
+      n3Text: "「日本語・英語・中国語・韓国語・フランス語・スペイン語など10言語に対応。」",
+      n3Tag: "多言語音声",
+      n4Text: "「サブスクなし・登録なし・追跡なしの誠実なカメラアプリに出会えた。」",
+      n4Tag: "買い切り",
+      qrHint: "iPhone カメラでスキャンしてインストール",
+      qrBtn: "App Store を開く",
+      faqH2Pre: "よくある質問、",
+      faqH2Em: "まとめました",
+      faqSub: "買い切り・機種変更時の復元・プライバシーについて。",
+      fq0: "全ポーズをアンロックするには？",
+      fa0: "30種は無料です。鍵アイコン付きのポーズまたは設定（歯車）の解除ボタンをタップして「すべてアンロック」を選択してください。買い切りでサブスクはありません。",
+      fq1: "機種変更したらポーズが再びロックされました。",
+      fa1: "購入時と同じ Apple アカウントでサインインし、購入画面の「購入を復元」をタップしてください。ファミリー共有にも対応しています。",
+      fq2: "返金はどうすればいいですか？",
+      fa2: "お支払いは Apple が管理しています。<a class=\"pa-inline-link\" href=\"https://reportaproblem.apple.com\" target=\"_blank\" rel=\"noreferrer\">reportaproblem.apple.com</a> からいつでも申請できます。",
+      fq3: "カメラが真っ暗、または写真が保存されません。",
+      fa3: "「設定 › プライバシーとセキュリティ › カメラ」で PoseAid をオンにし、「写真 › PoseAid」で写真追加を許可してください。",
+      fq4: "言語変更や音声オフはできますか？",
+      fa4: "はい。アプリ内の歯車アイコンから、地球アイコンで10言語切替、スピーカーアイコンで音声オン・オフができます。",
+      fq5: "写真はサーバーにアップロードされますか？",
+      fa5: "いいえ。すべて iPhone 内で処理され、データ収集は一切ありません。詳細は<a class=\"pa-inline-link\" href=\"privacy.html\">プライバシーポリシー</a>をご覧ください。",
+      supportTitle: "お困りのことや新ポーズのリクエストは？",
+      supportDesc: "ご質問や不具合報告は通常2営業日以内にご返信します。",
+      footerTag: "iPhone 用のポケット写真ポーズ＆構図コーチ。",
+      footerDownload: "ダウンロード",
+      footerQr: "QRコード",
+      footerSupportCol: "サポート",
+      footerFaq: "よくある質問",
+      footerContact: "お問い合わせ",
+      footerLegal: "法的情報",
+      footerPrivacy: "プライバシーポリシー",
+      footerRefund: "Apple の返金手続き"
+    },
+    ko: {
+      htmlLang: "ko",
+      brand: "PoseAid",
+      navHow: "사용법",
+      navFeatures: "기능",
+      navPrivacy: "개인정보",
+      navFaq: "FAQ",
+      navSupport: "지원",
+      navCta: "앱 받기",
+      h1Pre: "모든 사진에서 ",
+      h1Em: "자연스럽게",
+      heroSub: "카메라 앞에서 어색하게 굳을 필요 없어요.<br>포즈를 고르고 실시간 윤곽선에 맞추면, 10개 언어 음성 코치가 바로 안내해 드립니다.",
+      ctaSmall: "App Store에서",
+      ctaBig: "iPhone 앱 다운로드",
+      ctaScan: "QR 코드 스캔",
+      heroNote: "30개 포즈 무료 · 1회 결제로 766개 평생 잠금 해제 · 구독 없음 · 100% 기기 내 처리",
+      sticker1: "766개 참고 포즈",
+      sticker2: "실시간 음성 코칭",
+      sticker3: "10개 언어 지원",
+      sticker4: "100% 로컬 실행",
+      stepsH2Pre: "단 3단계로 ",
+      stepsH2Em: "인생샷 완성",
+      stepsSub: "혼자 삼각대로 찍든, 여행 커플샷이든, 온 가족 사진이든 이제 고민하지 마세요.",
+      step1Pill: "1단계 · 고르기",
+      step1Title: "766개 엄선 포즈 탐색",
+      step1Desc: "서서, 앉아서, 기대서, 혼자, 커플, 단체 필터로 몇 초 만에 딱 맞는 포즈를 찾으세요.",
+      step2Pill: "2단계 · 맞추기",
+      step2Title: "실시간 윤곽선 따라 하기",
+      step2Desc: "카메라 화면의 윤곽선에 맞추면서 삼분할선·머리 위 여백·수평선까지 함께 확인하세요.",
+      step3Pill: "3단계 · 듣고 찍기",
+      step3Title: "음성 코치의 현장 안내",
+      step3Desc: "“조금만 뒤로 가세요”, “왼팔을 살짝 올려보세요” — 누가 찍어줘도 자연스럽게 성공합니다.",
+      featH2Pre: "셔터를 누르는 ",
+      featH2Em: "그 순간을 위해",
+      featSub: "나중에 보정으로 고치지 마세요. 직접 서거나 찍어주는 사람 모두 한눈에 알 수 있습니다.",
+      f1Tag: "포즈 라이브러리",
+      f1Title: "766개 참고 포즈",
+      f1Desc: "자세, 의상, 소품, 인원별로 깔끔하게 정리되어 있습니다.",
+      f2Tag: "실시간 가이드",
+      f2Title: "윤곽선 & 구도",
+      f2Desc: "삼분할 격자, 여백 균형, 수평선 가이드 기본 제공.",
+      f3Tag: "음성 코치",
+      f3Title: "10개 언어 안내",
+      f3Desc: "한국어, 영어, 중국어, 일본어, 프랑스어, 스페인어 등 즉시 전환.",
+      f4Tag: "구독 없음",
+      f4Title: "1회 영구 결제",
+      f4Desc: "30개 무료 체험 후 단 한 번 결제로 766개 평생 이용 및 가족 공유 지원.",
+      principleLabel: "PoseAid를 만든 이유",
+      principleText: "대부분의 포즈 앱은 비싼 주간 구독을 요구하거나 사진을 서버로 보냅니다. PoseAid는 단순하고 정직하며 완전히 프라이빗합니다 — 구독 없이 iPhone 안에서 바로 코칭받으세요.",
+      privH2Pre: "내 사진은 ",
+      privH2Em: "오직 내 기기에",
+      privSub: "회원가입 없음, 클라우드 업로드 없음, 추적 분석 없음.",
+      p1Title: "100% 기기 내 로컬 처리",
+      p1Desc: "포즈 인식, 윤곽선, 구도 힌트, 음성 코칭이 모두 iPhone 안에서 처리됩니다. 사진은 외부로 전송되지 않습니다. <a class=\"pa-inline-link\" href=\"privacy.html\">개인정보 처리방침</a>",
+      p2Title: "1회 결제 평생 이용 · 구독 없음",
+      p2Desc: "모든 카테고리에서 30개 포즈를 무료로 체험하세요. 마음에 들면 단 한 번의 결제로 766개 전체 포즈(추후 업데이트 포함)를 평생 사용할 수 있으며 가족 공유도 지원됩니다.",
+      walkH2Pre: "앱 화면을 ",
+      walkH2Em: "미리 보세요",
+      walkSub: "양옆 화면이나 아래 점을 눌러 주요 화면을 살펴보세요.",
+      slides: [
+        { title: "스마트 포즈 카메라", desc: "포즈를 고르고 실시간 윤곽선에 맞춰 바로 촬영하세요." },
+        { title: "앉은 포즈 & 자연스러운 컷", desc: "서서, 앉아서, 의상, 소품을 한 번의 탭으로 필터링." },
+        { title: "커플 & 단체 포즈", desc: "두 명 이상도 명확한 윤곽선으로 손쉽게 구도 완성." },
+        { title: "10개 언어 음성 코치", desc: "앱 내에서 화면과 음성 언어를 즉시 변경할 수 있어요." },
+        { title: "1회 영구 잠금 해제", desc: "30개 무료 · 1회 결제로 766개 평생 이용, 구독 없음." }
+      ],
+      qrH2Pre: "가장 멋진 사진을 ",
+      qrH2Em: "지금 찍어볼까요?",
+      qrSub: "iPhone 카메라로 스캔하거나 아래 버튼을 눌러 App Store에서 열어보세요.",
+      n1Text: "“여행지에서 늘 어색하게 굳었는데, 이제 폰이 직접 목소리로 포즈를 알려줘요.”",
+      n1Tag: "솔로 & 여행",
+      n2Text: "“화면에 윤곽선이 바로 보이니까 커플 사진 찍는 시간이 열 배는 줄었어요.”",
+      n2Tag: "커플 사진",
+      n3Text: "“한국어, 영어, 중국어, 일본어, 프랑스어, 스페인어 등 10개 언어 음성 지원.”",
+      n3Tag: "다국어 음성",
+      n4Text: "“드디어 구독 유도도, 로그인도, 추적도 없는 정직한 카메라 앱을 찾았어요.”",
+      n4Tag: "1회 결제",
+      qrHint: "iPhone 카메라로 스캔해 설치하기",
+      qrBtn: "App Store 열기",
+      faqH2Pre: "궁금한 점, ",
+      faqH2Em: "여기 다 있어요",
+      faqSub: "잠금 해제, 기기 변경 복원, 개인정보 보호 안내.",
+      fq0: "전체 포즈를 잠금 해제하려면 어떻게 하나요?",
+      fa0: "30개 포즈는 무료입니다. 자물쇠 아이콘이 있는 포즈 또는 설정(톱니바퀴)의 잠금 해제 버튼을 눌러 전체 잠금 해제를 선택하세요. 구독이 아닌 1회 결제입니다.",
+      fq1: "새 iPhone으로 바꿨더니 포즈가 다시 잠겼어요.",
+      fa1: "구매한 동일한 Apple 계정으로 로그인한 뒤 결제 화면에서 ‘구매 복원’을 누르세요. 가족 공유도 지원됩니다.",
+      fq2: "환불은 어떻게 요청하나요?",
+      fa2: "모든 결제는 Apple에서 처리됩니다. <a class=\"pa-inline-link\" href=\"https://reportaproblem.apple.com\" target=\"_blank\" rel=\"noreferrer\">reportaproblem.apple.com</a>에서 언제든 요청할 수 있습니다.",
+      fq3: "카메라 화면이 까맣거나 사진이 저장되지 않아요.",
+      fa3: "설정 › 개인정보 보호 및 보안 › 카메라에서 PoseAid를 켜고, 사진 › PoseAid에서 사진 추가를 허용해 주세요.",
+      fq4: "언어를 바꾸거나 음성을 끌 수 있나요?",
+      fa4: "네. 앱 내 톱니바퀴 아이콘에서 지구본으로 10개 언어를 전환하고, 스피커로 음성 코칭을 켜고 끌 수 있습니다.",
+      fq5: "PoseAid가 제 사진을 업로드하나요?",
+      fa5: "아니요. 모든 처리는 iPhone 로컬에서 이뤄지며 데이터를 수집하지 않습니다. <a class=\"pa-inline-link\" href=\"privacy.html\">개인정보 처리방침</a>을 확인하세요.",
+      supportTitle: "도움이 필요하거나 원하는 포즈가 있나요?",
+      supportDesc: "문의, 버그 신고, 의견은 보통 영업일 기준 2일 이내에 답변드립니다.",
+      footerTag: "iPhone을 위한 포켓 사진 포즈 & 구도 코치.",
+      footerDownload: "다운로드",
+      footerQr: "QR 코드",
+      footerSupportCol: "지원",
+      footerFaq: "자주 묻는 질문",
+      footerContact: "지원 문의",
+      footerLegal: "법적 고지",
+      footerPrivacy: "개인정보 처리방침",
+      footerRefund: "Apple 환불"
+    },
     es: {
       htmlLang: "es",
       brand: "PoseAid",
@@ -434,21 +752,24 @@
 
   var state = { lang: "en", slide: 0 };
 
+  var SUPPORTED_LANGS = ["en", "fr", "es", "ja", "ko", "zh-Hans", "zh-Hant"];
+
   function detectInitialLang() {
     var params = new URLSearchParams(window.location.search);
     var q = params.get("lang");
-    if (q === "en" || q === "es" || q === "zh-Hans" || q === "zh-Hant") return q;
+    if (SUPPORTED_LANGS.indexOf(q) !== -1) return q;
     if (q === "zh" || window.location.hash === "#zh") return "zh-Hans";
-    if (window.location.hash === "#es") return "es";
+    var h = window.location.hash.replace(/^#/, "");
+    if (SUPPORTED_LANGS.indexOf(h) !== -1) return h;
     try {
       var saved = window.localStorage.getItem(STORAGE_KEY);
-      if (saved === "en" || saved === "es" || saved === "zh-Hans" || saved === "zh-Hant") return saved;
+      if (SUPPORTED_LANGS.indexOf(saved) !== -1) return saved;
     } catch (e) {}
     return "en";
   }
 
   function uiSuffix() {
-    return state.lang === "en" || state.lang === "es" ? "en" : "zh";
+    return state.lang === "zh-Hans" || state.lang === "zh-Hant" ? "zh" : "en";
   }
 
   function renderCarousel() {
@@ -486,8 +807,11 @@
       if (t[key] !== undefined) el.innerHTML = t[key];
     });
 
-    document.querySelectorAll(".pa-lang-btn").forEach(function (btn) {
-      btn.classList.toggle("active", btn.getAttribute("data-lang") === state.lang);
+    var langSelect = document.getElementById("pa-lang-select");
+    if (langSelect) langSelect.value = state.lang;
+
+    document.querySelectorAll(".pa-lang-pill[data-pick-lang]").forEach(function (pill) {
+      pill.classList.toggle("active", pill.getAttribute("data-pick-lang") === state.lang);
     });
 
     var suffix = uiSuffix();
@@ -509,9 +833,16 @@
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
 
-    document.querySelectorAll(".pa-lang-btn").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        applyLang(btn.getAttribute("data-lang"));
+    var langSelect = document.getElementById("pa-lang-select");
+    if (langSelect) {
+      langSelect.addEventListener("change", function () {
+        applyLang(langSelect.value);
+      });
+    }
+
+    document.querySelectorAll(".pa-lang-pill[data-pick-lang]").forEach(function (pill) {
+      pill.addEventListener("click", function () {
+        applyLang(pill.getAttribute("data-pick-lang"));
       });
     });
 

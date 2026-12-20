@@ -38,12 +38,15 @@
       </div>
 
       <div class="pa-nav-actions">
-        <div class="pa-lang-group" role="group" aria-label="Language switcher">
-          <button type="button" class="pa-lang-btn active" data-lang="en">EN</button>
-          <button type="button" class="pa-lang-btn" data-lang="es">ES</button>
-          <button type="button" class="pa-lang-btn" data-lang="zh-Hans">简</button>
-          <button type="button" class="pa-lang-btn" data-lang="zh-Hant">繁</button>
-        </div>
+        <select id="pa-lang-select" class="pa-lang-select" aria-label="Language">
+          <option value="en">🌐 English</option>
+          <option value="fr">🌐 Français</option>
+          <option value="es">🌐 Español</option>
+          <option value="ja">🌐 日本語</option>
+          <option value="ko">🌐 한국어</option>
+          <option value="zh-Hans">🌐 简体中文</option>
+          <option value="zh-Hant">🌐 繁體中文</option>
+        </select>
         <a href="https://apps.apple.com/app/poseaid/id6840150526" class="pa-cta-pill" target="_blank" rel="noreferrer" data-i18n="navCta">Get App</a>
       </div>
     </nav>
@@ -59,12 +62,12 @@
     </p>
 
     <div class="pa-lang-pills" aria-label="10 supported languages">
-      <span class="pa-lang-pill">English</span>
-      <span class="pa-lang-pill">中文</span>
-      <span class="pa-lang-pill">Français</span>
-      <span class="pa-lang-pill">Español</span>
-      <span class="pa-lang-pill">日本語</span>
-      <span class="pa-lang-pill">한국어</span>
+      <button type="button" class="pa-lang-pill" data-pick-lang="en">English</button>
+      <button type="button" class="pa-lang-pill" data-pick-lang="zh-Hans">中文</button>
+      <button type="button" class="pa-lang-pill" data-pick-lang="fr">Français</button>
+      <button type="button" class="pa-lang-pill" data-pick-lang="es">Español</button>
+      <button type="button" class="pa-lang-pill" data-pick-lang="ja">日本語</button>
+      <button type="button" class="pa-lang-pill" data-pick-lang="ko">한국어</button>
       <span class="pa-lang-pill" dir="rtl">العربية</span>
       <span class="pa-lang-pill">ไทย</span>
       <span class="pa-lang-pill">Русский</span>
